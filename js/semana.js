@@ -8,11 +8,23 @@
   var dia = Math.floor((Date.now() - new Date(new Date().getFullYear(), 0, 1)) / 86400000);
   var ini = Math.floor(dia / 7) % n;
   var ordem = PRATOS_SEMANA.map(function (_, i) { return PRATOS_SEMANA[(ini + i) % n]; });
+  var desta = ordem[0];
+  var out = root.querySelector('[data-desta]');
+  if (out) out.textContent = desta.nome;
   var slides = [], pontos = [];
 
-  ordem.forEach(function (nome, i) {
+  ordem.forEach(function (prato, i) {
+    var nome = prato.nome;
     var art = document.createElement('article');
     art.className = 'semana__slide';
+    if (prato.foto) {
+      var ph = document.createElement('img'); ph.className = 'semana__foto'; ph.src = prato.foto; ph.alt = nome; ph.loading = 'lazy'; ph.width = 640; ph.height = 400;
+      art.appendChild(ph);
+    } else {
+      var vazio = document.createElement('div'); vazio.className = 'semana__foto semana__foto--vazia';
+      vazio.setAttribute('aria-hidden', 'true'); vazio.textContent = 'Foto em breve';
+      art.appendChild(vazio);
+    }
     var num = document.createElement('span'); num.className = 'semana__n'; num.textContent = String(i + 1).padStart(2, '0');
     var h = document.createElement('h3'); h.textContent = nome;
     var a = document.createElement('a'); a.className = 'btn';

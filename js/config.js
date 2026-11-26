@@ -26,7 +26,12 @@ var FRUTAS = ['Limão', 'Morango', 'Maracujá', 'Kiwi', 'Abacaxi', 'Uva', 'Manga
 var MAX_FRUTAS = 2;
 var ACUCAR = ['Normal', 'Pouco açúcar', 'Sem açúcar', 'Com adoçante'];
 // Prato da semana: a vitrine gira pela semana do ano (1 prato por semana, em rodízio).
-var PRATOS_SEMANA = ['Lanche de cupim', 'Sarapatel', 'Caldo de kemga', 'Baião de dois'];
+var PRATOS_SEMANA = [
+  { nome: 'Lanche de cupim', foto: '' },
+  { nome: 'Sarapatel', foto: 'img/prato-sarapatel.jpg' },
+  { nome: 'Caldo de kemga', foto: '' },
+  { nome: 'Baião de dois', foto: 'img/prato-baiao-de-dois.jpg' }
+];
 
 // tipo 'cerveja' abre a escolha de tamanho; 'caipirinha' abre frutas e açúcar; sem tipo: adiciona direto
 var CARDAPIO = [

@@ -357,3 +357,9 @@ body.has-cartbar { padding-bottom: calc(var(--tabbar) + 92px); }
 .semana__dots button { width: 10px; height: 10px; border-radius: 999px; border: 0; padding: 0; background: var(--line); cursor: pointer; transition: width .3s, background .3s; }
 .semana__dots button.on { width: 28px; background: var(--green); }
 @media (min-width: 760px) { .semana__slide { flex-basis: calc((100% - 32px) / 3); } }
+.semana__foto { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 10px; margin: -4px 0 0; transition: transform .4s; }
+.semana__slide:hover .semana__foto { transform: scale(1.03); }
+.semana__foto { overflow: hidden; }
+.semana__desta { text-align: center; margin-top: 12px; font-size: 16px; }
+.semana__desta strong { color: var(--green); }
+.semana__foto--vazia { background: var(--brown); color: var(--cream); display: grid; place-items: center; font-family: var(--head); font-size: 20px; letter-spacing: .08em; text-transform: uppercase; opacity: .85; }
