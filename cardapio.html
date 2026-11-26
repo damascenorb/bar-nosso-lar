@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cardápio e pedido | Bar Nosso Lar 3 Irmãos</title>
+<meta name="description" content="Cervejas de 8 marcas, caipirinhas com a fruta que você escolher, chopp e petiscos. Peça pelo WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cardápio e pedido | Bar Nosso Lar 3 Irmãos">
+<meta property="og:description" content="Cervejas de 8 marcas, caipirinhas com a fruta que você escolher, chopp e petiscos. Peça pelo WhatsApp.">
+<meta property="og:image" content="share.jpg">
+<meta name="theme-color" content="#2a1a10">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="top">
+  <div class="wrap top__bar">
+    <a class="brand" href="index.html"><img src="img/logo.png" alt="" width="46" height="46"><span>Nosso Lar<small>3 Irmãos</small></span></a>
+    <nav class="menu" aria-label="Principal"><a href="index.html">Início</a><a href="cardapio.html" aria-current="page">Cardápio</a><a href="historia.html">Nossa história</a><a href="contato.html">Contato</a></nav>
+    <a class="cartbtn" href="pedido.html" aria-label="Ver pedido"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6.2"/><circle cx="10" cy="20.5" r="1.3"/><circle cx="17" cy="20.5" r="1.3"/></svg><span class="badge" data-count hidden>0</span></a>
+  </div>
+</header>
+<main id="conteudo">
+  <div class="page-head"><div class="wrap"><h1 class="reveal">Cardápio</h1><p>Toque em Adicionar ou Escolher. O pedido vai pelo WhatsApp no final.</p></div></div>
+  <nav class="catnav" aria-label="Categorias"><div class="wrap catnav__list" data-catnav></div></nav>
+  <div class="wrap" data-menu></div>
+</main>
+<dialog class="sheet" data-sheet aria-labelledby="sheet-t">
+  <form method="dialog">
+    <div class="sheet__head">
+      <div><h2 id="sheet-t" data-sheet-title>Item</h2><p class="muted" data-sheet-sub></p></div>
+      <button class="sheet__x" type="button" data-sheet-close aria-label="Fechar">×</button>
+    </div>
+    <div class="sheet__body"></div>
+    <div class="sheet__foot">
+      <span class="stepper stepper--light"><button type="button" data-step="-1" aria-label="Menos um">−</button><output data-qty aria-live="polite">1</output><button type="button" data-step="1" aria-label="Mais um">+</button></span>
+      <button class="btn" type="submit" data-sheet-add>Adicionar</button>
+    </div>
+  </form>
+</dialog>
+<div class="cartbar" data-cartbar><a href="pedido.html"><span class="cartbar__n" data-bar-n>0</span><span>Ver pedido · <span data-bar-total>R$ 0,00</span></span><span class="cartbar__go">Finalizar</span></a></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__grid">
+      <div>
+        <h3>Bar Nosso Lar 3 Irmãos</h3>
+        <p>Sinuca, cerveja gelada e petisco desde a garagem da nossa mãe.</p>
+        <p style="margin-top:12px"><a data-mapa href="contato.html"><span data-endereco></span></a></p>
+      </div>
+      <div>
+        <h3>Horário</h3>
+        <dl class="hours" data-hours></dl>
+      </div>
+      <div>
+        <h3>Contato</h3>
+        <ul>
+          <li><a data-wa href="contato.html">WhatsApp</a></li>
+          <li><a data-email href="contato.html"></a></li>
+          <li><a data-insta href="contato.html"></a></li>
+          <li><a href="cardapio.html">Cardápio</a></li>
+          <li><a href="historia.html">Nossa história</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot__legal">
+      <span>&copy; <span data-year>2026</span> Bar Nosso Lar 3 Irmãos. Proibida a venda de bebidas alcoólicas para menores de 18 anos.</span>
+      <a href="creditos.html">Créditos das fotos</a>
+    </div>
+  </div>
+</footer>
+<nav class="tabbar" aria-label="Atalhos"><a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Início</a><a href="cardapio.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v8a3 3 0 0 0 6 0V3M10 3v18M17 3c-1.7 1.3-2.5 3.3-2.5 6s.8 4 2.5 4v8"/></svg>Cardápio</a><a href="pedido.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6.2"/><circle cx="10" cy="20.5" r="1.3"/><circle cx="17" cy="20.5" r="1.3"/></svg>Pedido<span class=badge data-count hidden>0</span></a><a href="contato.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Contato</a></nav>
+<script src="js/config.js"></script>
+<script src="js/site.js"></script>
+<script src="js/cardapio.js"></script>
+</body>
+</html>
