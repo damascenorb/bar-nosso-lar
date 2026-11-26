@@ -28,9 +28,9 @@ var ACUCAR = ['Normal', 'Pouco açúcar', 'Sem açúcar', 'Com adoçante'];
 // Prato da semana: a vitrine gira pela semana do ano (1 prato por semana, em rodízio).
 // foto: caminho em img/ (ex.: 'img/prato-cupim.jpg'). Sem foto, deixe '' e o card fica sem imagem.
 var PRATOS_SEMANA = [
-  { nome: 'Lanche de cupim', foto: '' },
+  { nome: 'Lanche de cupim', foto: 'img/prato-lanche-de-cupim.jpg' },
   { nome: 'Sarapatel', foto: 'img/prato-sarapatel.jpg' },
-  { nome: 'Caldo de kemga', foto: '' },
+  { nome: 'Caldo de kemga', foto: 'img/prato-caldo-de-kemga.jpg' },
   { nome: 'Baião de dois', foto: 'img/prato-baiao-de-dois.jpg' }
 ];
 
