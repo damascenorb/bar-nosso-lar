@@ -40,7 +40,7 @@
     act.innerHTML = '';
     if (it.tipo === 'whatsapp') {
       var w = el('a', 'add', 'Pedir no WhatsApp'); w.href = waLink('Quero o ' + it.nome + ' (prato da semana).');
-      w.target = '_blank'; w.rel = 'noopener'; w.setAttribute('aria-label', 'Pedir ' + it.nome + ' no WhatsApp');
+      w.target = '_blank'; w.rel = 'noopener';
       act.append(w); return;
     }
     if (it.tipo) {

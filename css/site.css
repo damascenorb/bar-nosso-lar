@@ -352,7 +352,7 @@ body.has-cartbar { padding-bottom: calc(var(--tabbar) + 92px); }
 .semana__slide:hover { transform: translateY(-2px); }
 .semana__slide > :not(.semana__foto):not(.semana__tag) { margin-inline: 24px; }
 .semana__slide > .semana__n { margin-top: 20px; }
-.semana__n { font-family: var(--head); font-size: 15px; letter-spacing: .1em; color: var(--amber); font-weight: 600; }
+.semana__n { font-family: var(--head); font-size: 15px; letter-spacing: .1em; color: var(--wood); font-weight: 600; }
 .semana__slide h3 { font-size: clamp(26px, 3vw, 34px); line-height: 1.05; }
 .semana__slide .btn { margin-top: auto; align-self: flex-start; min-height: 46px; font-size: 16px; }
 .semana__foto { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: center; margin: 0; overflow: hidden; }
