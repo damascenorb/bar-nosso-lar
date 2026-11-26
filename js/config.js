@@ -68,7 +68,11 @@ var CARDAPIO = [
     { nome: 'Isca de peixe', preco: 48, desc: 'Com molho tártaro' },
     { nome: 'Pastel, 6 unidades', preco: 30, desc: 'Carne, queijo ou misto' },
     { nome: 'Tábua de frios', preco: 55, desc: 'Queijos, salame e azeitona' }
-  ] }
+  ] },
+  // o prato da semana vem de PRATOS_SEMANA; o preço não está definido, então o pedido é pelo WhatsApp
+  { id: 'prato-semana', nome: 'Prato da semana', foto: 'img/prato-baiao-de-dois.jpg', desc: 'Muda toda semana. Peça pelo WhatsApp e confirme o preço.', itens: PRATOS_SEMANA.map(function (p) {
+    return { nome: p.nome, preco: null, tipo: 'whatsapp', desc: 'Prato da semana' };
+  }) }
 ];
 
 if (typeof module !== 'undefined') module.exports = { BAR: BAR, TAMANHOS: TAMANHOS, EXTRA_PREMIUM: EXTRA_PREMIUM, CARDAPIO: CARDAPIO };

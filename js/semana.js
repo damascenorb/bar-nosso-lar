@@ -25,6 +25,10 @@
       vazio.setAttribute('aria-hidden', 'true'); vazio.textContent = 'Foto em breve';
       art.appendChild(vazio);
     }
+    if (i === 0) {
+      var tag = document.createElement('span'); tag.className = 'semana__tag'; tag.textContent = 'Prato da semana';
+      art.appendChild(tag);
+    }
     var num = document.createElement('span'); num.className = 'semana__n'; num.textContent = String(i + 1).padStart(2, '0');
     var h = document.createElement('h3'); h.textContent = nome;
     var a = document.createElement('a'); a.className = 'btn';

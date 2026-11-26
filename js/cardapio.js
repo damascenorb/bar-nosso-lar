@@ -22,7 +22,7 @@
       var li = el('li', 'item');
       li.append(el('span', 'item__name', it.nome));
       if (it.desc) li.append(el('span', 'item__desc', it.desc));
-      var price = it.tipo === 'cerveja' ? 'a partir de ' + brl(precoCerveja(it)) : brl(it.preco);
+      var price = it.tipo === 'cerveja' ? 'a partir de ' + brl(precoCerveja(it)) : it.preco == null ? 'Preço no WhatsApp' : brl(it.preco);
       li.append(el('span', 'item__price', price));
       var act = el('div', 'item__act'); act.dataset.item = it.nome;
       li.append(act);
@@ -38,6 +38,11 @@
   function renderAct(act) {
     var it = act._it;
     act.innerHTML = '';
+    if (it.tipo === 'whatsapp') {
+      var w = el('a', 'add', 'Pedir no WhatsApp'); w.href = waLink('Quero o ' + it.nome + ' (prato da semana).');
+      w.target = '_blank'; w.rel = 'noopener'; w.setAttribute('aria-label', 'Pedir ' + it.nome + ' no WhatsApp');
+      act.append(w); return;
+    }
     if (it.tipo) {
       var b = el('button', 'add add--choose', 'Escolher'); b.type = 'button';
       b.setAttribute('aria-label', 'Escolher opções de ' + it.nome);

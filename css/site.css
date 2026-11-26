@@ -348,18 +348,19 @@ body.has-cartbar { padding-bottom: calc(var(--tabbar) + 92px); }
 .semana__track { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 4px 2px 8px; }
 .semana__track::-webkit-scrollbar { display: none; }
 .semana__track:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; border-radius: 16px; }
-.semana__slide { flex: 0 0 84%; scroll-snap-align: start; background: var(--paper); border-radius: var(--radius); padding: 28px 24px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 14px; transition: transform .2s; }
+.semana__slide { position: relative; flex: 0 0 84%; scroll-snap-align: start; background: var(--paper); border-radius: var(--radius); padding: 0 0 24px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 12px; overflow: hidden; transition: transform .2s; }
 .semana__slide:hover { transform: translateY(-2px); }
+.semana__slide > :not(.semana__foto):not(.semana__tag) { margin-inline: 24px; }
+.semana__slide > .semana__n { margin-top: 20px; }
 .semana__n { font-family: var(--head); font-size: 15px; letter-spacing: .1em; color: var(--amber); font-weight: 600; }
 .semana__slide h3 { font-size: clamp(26px, 3vw, 34px); line-height: 1.05; }
 .semana__slide .btn { margin-top: auto; align-self: flex-start; min-height: 46px; font-size: 16px; }
+.semana__foto { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: center; margin: 0; overflow: hidden; }
+.semana__foto--vazia { background: var(--brown); color: var(--cream); display: grid; place-items: center; font-family: var(--head); font-size: 20px; letter-spacing: .08em; text-transform: uppercase; opacity: .85; }
+.semana__tag { position: absolute; top: 14px; left: 14px; z-index: 2; background: #c62828; color: #fff; font-family: var(--head); font-weight: 600; font-size: 14px; letter-spacing: .06em; text-transform: uppercase; padding: 8px 14px; border-radius: 999px; box-shadow: 0 4px 12px rgba(0, 0, 0, .25); }
 .semana__dots { display: flex; justify-content: center; gap: 8px; margin-top: 16px; }
 .semana__dots button { width: 10px; height: 10px; border-radius: 999px; border: 0; padding: 0; background: var(--line); cursor: pointer; transition: width .3s, background .3s; }
 .semana__dots button.on { width: 28px; background: var(--green); }
-@media (min-width: 760px) { .semana__slide { flex-basis: calc((100% - 32px) / 3); } }
-.semana__foto { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 10px; margin: -4px 0 0; transition: transform .4s; }
-.semana__slide:hover .semana__foto { transform: scale(1.03); }
-.semana__foto { overflow: hidden; }
 .semana__desta { text-align: center; margin-top: 12px; font-size: 16px; }
 .semana__desta strong { color: var(--green); }
-.semana__foto--vazia { background: var(--brown); color: var(--cream); display: grid; place-items: center; font-family: var(--head); font-size: 20px; letter-spacing: .08em; text-transform: uppercase; opacity: .85; }
+@media (min-width: 760px) { .semana__slide { flex-basis: calc((100% - 32px) / 3); } }
