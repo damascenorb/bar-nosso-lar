@@ -364,3 +364,4 @@ body.has-cartbar { padding-bottom: calc(var(--tabbar) + 92px); }
 .semana__desta { text-align: center; margin-top: 12px; font-size: 16px; }
 .semana__desta strong { color: var(--green); }
 @media (min-width: 760px) { .semana__slide { flex-basis: calc((100% - 32px) / 3); } }
+@media (min-width: 1024px) { .semana__slide { flex-basis: calc((100% - 48px) / 4); } }
