@@ -356,7 +356,6 @@ body.has-cartbar { padding-bottom: calc(var(--tabbar) + 92px); }
 .semana__slide h3 { font-size: clamp(26px, 3vw, 34px); line-height: 1.05; }
 .semana__slide .btn { margin-top: auto; align-self: flex-start; min-height: 46px; font-size: 16px; }
 .semana__foto { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: center; margin: 0; overflow: hidden; }
-.semana__foto--vazia { background: var(--brown); color: var(--cream); display: grid; place-items: center; font-family: var(--head); font-size: 20px; letter-spacing: .08em; text-transform: uppercase; opacity: .85; }
 .semana__tag { position: absolute; top: 14px; left: 14px; z-index: 2; background: #c62828; color: #fff; font-family: var(--head); font-weight: 600; font-size: 14px; letter-spacing: .06em; text-transform: uppercase; padding: 8px 14px; border-radius: 999px; box-shadow: 0 4px 12px rgba(0, 0, 0, .25); }
 .semana__dots { display: flex; justify-content: center; gap: 8px; margin-top: 16px; }
 .semana__dots button { width: 10px; height: 10px; border-radius: 999px; border: 0; padding: 0; background: var(--line); cursor: pointer; transition: width .3s, background .3s; }
@@ -366,3 +365,4 @@ body.has-cartbar { padding-bottom: calc(var(--tabbar) + 92px); }
 @media (min-width: 760px) { .semana__slide { flex-basis: calc((100% - 32px) / 3); } }
 @media (min-width: 1024px) { .semana__slide { flex-basis: calc((100% - 48px) / 4); } }
 .semana__nav[hidden], .semana__dots[hidden] { display: none; }
+.semana__tag--solo { position: static; align-self: flex-start; margin: 20px 24px 0; }

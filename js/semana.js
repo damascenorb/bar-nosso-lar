@@ -20,13 +20,10 @@
     if (prato.foto) {
       var ph = document.createElement('img'); ph.className = 'semana__foto'; ph.src = prato.foto; ph.alt = nome; ph.loading = 'lazy'; ph.width = 640; ph.height = 400;
       art.appendChild(ph);
-    } else {
-      var vazio = document.createElement('div'); vazio.className = 'semana__foto semana__foto--vazia';
-      vazio.setAttribute('aria-hidden', 'true'); vazio.textContent = 'Foto em breve';
-      art.appendChild(vazio);
     }
     if (i === 0) {
       var tag = document.createElement('span'); tag.className = 'semana__tag'; tag.textContent = 'Prato da semana';
+      if (!prato.foto) tag.className += ' semana__tag--solo';
       art.appendChild(tag);
     }
     var num = document.createElement('span'); num.className = 'semana__n'; num.textContent = String(i + 1).padStart(2, '0');

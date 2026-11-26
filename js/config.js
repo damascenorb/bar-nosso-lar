@@ -26,6 +26,7 @@ var FRUTAS = ['Limão', 'Morango', 'Maracujá', 'Kiwi', 'Abacaxi', 'Uva', 'Manga
 var MAX_FRUTAS = 2;
 var ACUCAR = ['Normal', 'Pouco açúcar', 'Sem açúcar', 'Com adoçante'];
 // Prato da semana: a vitrine gira pela semana do ano (1 prato por semana, em rodízio).
+// foto: caminho em img/ (ex.: 'img/prato-cupim.jpg'). Sem foto, deixe '' e o card fica sem imagem.
 var PRATOS_SEMANA = [
   { nome: 'Lanche de cupim', foto: '' },
   { nome: 'Sarapatel', foto: 'img/prato-sarapatel.jpg' },
