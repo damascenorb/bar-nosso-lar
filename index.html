@@ -45,6 +45,18 @@
     </div>
   </section>
 
+  <section class="wrap block semana" aria-labelledby="semana-h" data-semana>
+    <div class="block__head">
+      <div><span class="kicker">Muda toda semana</span><h2 id="semana-h">Prato da semana</h2></div>
+      <div class="semana__nav">
+        <button type="button" class="semana__btn" data-prev aria-label="Prato anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+        <button type="button" class="semana__btn" data-next aria-label="Próximo prato"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+    <div class="semana__track" data-track tabindex="0" aria-label="Pratos da semana, deslize para o lado"></div>
+    <div class="semana__dots" data-dots></div>
+  </section>
+
   <section class="wrap block" aria-labelledby="como-h">
     <div class="block__head"><h2 id="como-h">Como pedir</h2></div>
     <ol class="steps">
@@ -103,5 +115,6 @@
 <nav class="tabbar" aria-label="Atalhos"><a href="index.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Início</a><a href="cardapio.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v8a3 3 0 0 0 6 0V3M10 3v18M17 3c-1.7 1.3-2.5 3.3-2.5 6s.8 4 2.5 4v8"/></svg>Cardápio</a><a href="pedido.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6.2"/><circle cx="10" cy="20.5" r="1.3"/><circle cx="17" cy="20.5" r="1.3"/></svg>Pedido<span class=badge data-count hidden>0</span></a><a href="contato.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Contato</a></nav>
 <script src="js/config.js"></script>
 <script src="js/site.js"></script>
+<script src="js/semana.js"></script>
 </body>
 </html>

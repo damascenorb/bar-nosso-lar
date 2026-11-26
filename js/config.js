@@ -25,6 +25,8 @@ var EXTRA_PREMIUM = 3;
 var FRUTAS = ['Limão', 'Morango', 'Maracujá', 'Kiwi', 'Abacaxi', 'Uva', 'Manga', 'Tangerina'];
 var MAX_FRUTAS = 2;
 var ACUCAR = ['Normal', 'Pouco açúcar', 'Sem açúcar', 'Com adoçante'];
+// Prato da semana: a vitrine gira pela semana do ano (1 prato por semana, em rodízio).
+var PRATOS_SEMANA = ['Lanche de cupim', 'Sarapatel', 'Caldo de kemga', 'Baião de dois'];
 
 // tipo 'cerveja' abre a escolha de tamanho; 'caipirinha' abre frutas e açúcar; sem tipo: adiciona direto
 var CARDAPIO = [
