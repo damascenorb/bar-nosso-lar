@@ -54,5 +54,13 @@
   track.addEventListener('scroll', ativo, { passive: true });
   root.querySelector('[data-prev]').addEventListener('click', function () { track.scrollBy({ left: -passo(), behavior: 'smooth' }); });
   root.querySelector('[data-next]').addEventListener('click', function () { track.scrollBy({ left: passo(), behavior: 'smooth' }); });
+  // sem nada para rolar (desktop, 4 cards na tela), setas e bolinhas somem
+  function ajusta() {
+    var sobra = track.scrollWidth > track.clientWidth + 2;
+    root.querySelector('.semana__nav').hidden = !sobra;
+    dots.hidden = !sobra;
+  }
+  window.addEventListener('resize', ajusta);
+  ajusta();
   ativo();
 })();
